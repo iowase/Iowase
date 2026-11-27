@@ -9,3 +9,5 @@
  [straw](https://scarameowwr.straw.page)    x   [Atabook](https://aloysha.atabook.org/)
 
 ![gif](https://media1.tenor.com/m/ThBcvg9PSXgAAAAd/ruimailov-genshin-impact.gif)
+
+ Follow and/or int i'm friendly ^^
